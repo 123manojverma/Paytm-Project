@@ -9,12 +9,16 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "dependencies": {
     "@prisma/client": "^6.19.0",
     "dotenv": "^16.0.3"
   },
+  "devDependencies": {
+    "prisma": "^6.19.0"
+  },
   "exports": {
-    "./client": "./index.ts"
+    "./client": "./index.ts",
+    ".": "./index.ts"
   }
 }
